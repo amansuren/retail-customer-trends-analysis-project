@@ -1,9 +1,9 @@
 # 🛍️ Customer Shopping Behaviour Analysis
  
-## 📊 Full Business Analysis & Insights [ [View on Notion]() ]
+## 📊 Full Business Analysis & Insights [ [View on Notion](https://app.notion.com/p/Vora-Retail-Customer-Shopping-Behaviour-Analysis-2b0a64a6dd958014a9f8e7d223c9bf52?source=copy_link) ]
  
-> The GitHub repository contains all technical code and pipeline documentation.
-> The **[Notion page](https://your-notion-page-link-here)** contains the full business analysis — problem statement, SQL insights, KPIs, recommendations, and key takeaways.
+This GitHub repository contains all technical code and pipeline documentation.
+The **[Notion page](https://app.notion.com/p/Vora-Retail-Customer-Shopping-Behaviour-Analysis-2b0a64a6dd958014a9f8e7d223c9bf52?source=copy_link)** contains the full business analysis — problem statement, SQL insights, KPIs, recommendations, and key takeaways.
 
 
 ## Pipeline Overview
@@ -49,4 +49,4 @@ Run all cells in `notebooks/customer_shopping_behaviour.ipynb` top-to-bottom.
  
 ---
  
-📊 **Business insights, recommendations, and findings** [[Notion Page](https://your-notion-page-link-here)]
+📊 **Business insights, recommendations, and findings** [[Notion page](https://app.notion.com/p/Vora-Retail-Customer-Shopping-Behaviour-Analysis-2b0a64a6dd958014a9f8e7d223c9bf52?source=copy_link)]
