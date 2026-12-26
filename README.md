@@ -1,6 +1,6 @@
 # 🛍️ Customer Shopping Behaviour Analysis
  
-## 📊 Full Business Analysis & Insights [ [View on Notion](https://app.notion.com/p/Vora-Retail-Customer-Shopping-Behaviour-Analysis-2b0a64a6dd958014a9f8e7d223c9bf52?source=copy_link) ]
+## Full Business Analysis & Insights [ [View on Notion](https://app.notion.com/p/Vora-Retail-Customer-Shopping-Behaviour-Analysis-2b0a64a6dd958014a9f8e7d223c9bf52?source=copy_link) ]
  
 This GitHub repository contains all technical code and pipeline documentation.
 The **[Notion page](https://app.notion.com/p/Vora-Retail-Customer-Shopping-Behaviour-Analysis-2b0a64a6dd958014a9f8e7d223c9bf52?source=copy_link)** contains the full business analysis — problem statement, SQL insights, KPIs, recommendations, and key takeaways.
@@ -20,17 +20,6 @@ Raw CSV  -->  Python ETL -->  PostgreSQL  -->  SQL Analysis  -->  Power BI
 5. Drop redundant `promo_code_used` column
 6. Load to PostgreSQL via SQLAlchemy
  
-
-
-## Tech Stack
- 
-* Python 3.10, Pandas 
-* PostgreSQL 14
-* SQLAlchemy, psycopg2 
-* PostgreSQL (CTEs, window functions) 
-* Power BI
-
-
 ## Setup
  
 ```bash
@@ -46,6 +35,17 @@ database = "customer_behaviour"
 ```
  
 Run all cells in `notebooks/customer_shopping_behaviour.ipynb` top-to-bottom.
+
+## Tech Stack
+ 
+* Python 3.10, Pandas 
+* PostgreSQL 14
+* SQLAlchemy, psycopg2 
+* PostgreSQL (CTEs, window functions) 
+* Power BI
+
+
+
  
 ---
  
